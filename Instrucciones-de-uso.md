@@ -13,11 +13,11 @@ La base de datos,el usuario y la tabla que se vaya a manipular, deben existir.
 
 * Edita el archivo **index.html** , busca estas líneas
 
-> <table class="tabla_flexible table table-bordered table-hover table-condensed" tabla="TablaOrigen">`
-> <input type="button" value="Todos" id="todos" tabla-orig="TablaOrigen" class="btn btn-primary"/>`
-> <input type="button" value="Anterior" id="anterior" tabla-orig="TablaOrigen" class="btn btn-primary"/>`
-> <input type="button" id="siguiente" tabla-orig="TablaOrigen" value="Siguiente" class="btn btn-primary"/>`
-> <input type="button" value="Últimos" id="ultimos" tabla-orig="TablaOrigen" class="btn btn-primary"/>`
+`<table class="tabla_flexible table table-bordered table-hover table-condensed" tabla="TablaOrigen">`
+`<input type="button" value="Todos" id="todos" tabla-orig="TablaOrigen" class="btn btn-primary"/>`
+`<input type="button" value="Anterior" id="anterior" tabla-orig="TablaOrigen" class="btn btn-primary"/>`
+`<input type="button" id="siguiente" tabla-orig="TablaOrigen" value="Siguiente" class="btn btn-primary"/>`
+`<input type="button" value="Últimos" id="ultimos" tabla-orig="TablaOrigen" class="btn btn-primary"/>`
 
 En donde diga **TablaOrigen** sustituir por el nombre de la tabla que se quiera manipular en la base de datos
 
