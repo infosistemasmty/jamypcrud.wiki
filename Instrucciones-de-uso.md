@@ -21,3 +21,8 @@ La base de datos,el usuario y la tabla que se vaya a manipular, deben existir.
 
 En donde diga **TablaOrigen** sustituir por el nombre de la tabla que se quiera manipular en la base de datos
 
+### Opcional
+
+Editar el archivo **js/callbacks.js** y ahí puede definir qué campo omitir al desplegar los formularios y el listado de registros de dicha tabla
+
+_filtros_listado($(".tabla_flexible").attr("tabla"),"**id"**);_
