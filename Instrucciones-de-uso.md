@@ -26,3 +26,9 @@ En donde diga **TablaOrigen** sustituir por el nombre de la tabla que se quiera 
 Editar el archivo **js/callbacks.js** y ahí puede definir qué campo omitir al desplegar los formularios y el listado de registros de dicha tabla
 
 _filtros_listado($(".tabla_flexible").attr("tabla"),"**id"**);_
+
+En este ejemplo, se omite el campo id.
+
+## ¡Eso es todo!
+
+Contacto: [infosistemasmty@gmail.com](mailto: infosistemasmty@gmail.com)
