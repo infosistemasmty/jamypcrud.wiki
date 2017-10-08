@@ -1,9 +1,0 @@
-## Configuración
-Con tan solo unos cuantos pasos, tendrás tus formularios de **altas**,**bajas** y **cambios**,además de **listados** y 
-**eliminación** de registros, listos para usarse.
-
-* Edita el archivo **config.php** con los datos correspondientes a la conexión a tu servidor y base de datos
-> define("DBHOST","");//servidor de la base de datos.Normalmente es localhost
-> define("DBU","");//usuario con permisos para usar la base de datos
-> define("DBP","");//password del usuario de la base de datos
-> define("DBN","");//nombre de la base de datos existente
