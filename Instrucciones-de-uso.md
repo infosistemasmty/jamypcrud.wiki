@@ -31,4 +31,4 @@ En este ejemplo, se omite el campo id.
 
 ## ¡Eso es todo!
 
-Contacto: [infosistemasmty@gmail.com](mailto: infosistemasmty@gmail.com)
+Contacto: [infosistemasmty@gmail.com]
